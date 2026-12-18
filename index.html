@@ -6,14 +6,47 @@
     <meta name="theme-color" content="#28614e" />
     <meta
       name="description"
-      content="端末内で使える、2D・3D間取りと家具配置のシミュレーター"
+      content="部屋の寸法に合わせて間取りを描き、机やベッドを置いた様子を2D・3Dで確かめられます。図面の編集と保存は端末内で行います。"
     />
+    <link rel="canonical" href="https://yu-zora.com/tools/madori/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yu-zora.com/tools/madori/" />
+    <meta property="og:title" content="madori — 暮らしを、描こう。" />
+    <meta
+      property="og:description"
+      content="間取りを描いて家具を並べ、通路の広さや家具の高さを2D・3Dで確かめられます。"
+    />
+    <meta
+      property="og:image"
+      content="https://yu-zora.com/assets/social/yu-zora.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="./icon.svg" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <title>madori — 暮らしを、描こう。</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main
+        style="
+          max-width: 36rem;
+          margin: 8vh auto;
+          padding: 1.25rem;
+          font: 1rem/1.8 system-ui, sans-serif;
+          color: #244638;
+        "
+      >
+        <h1>madori</h1>
+        <p>
+          部屋の寸法に合わせて間取りを描き、机やベッドの配置を試せます。2Dでドアの前や家具の間の通路を、3Dで家具の高さや部屋の見え方を確かめられます。
+        </p>
+        <p>図面の編集と保存は端末内で行います。</p>
+        <noscript><p>間取りの編集にはJavaScriptが必要です。</p></noscript>
+        <a href="https://yu-zora.com/tools/Tool06_madori/"
+          >madoriの使い方と家具配置の例を見る</a
+        >
+      </main>
+    </div>
     <script type="module" src="/app/floorplan/main.tsx"></script>
   </body>
 </html>
